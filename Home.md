@@ -1,1 +1,1 @@
-Welcome to the fintech_mock wiki!
+いろいろ書いていく
